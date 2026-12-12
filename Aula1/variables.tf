@@ -13,7 +13,7 @@ variable "environment_name" {
 variable "ami_id" {
   description = "AMI a ser usada nas instâncias"
   type        = string
-  default     = "ami-0360c520857e3138f"
+  default     = "ami-0bea84de378110048"
 }
 
 # Tipo de instância
@@ -34,18 +34,18 @@ variable "ssh_access_cidr" {
 variable "vpc_id" {
   description = "ID da VPC existente onde os recursos serão criados"
   type        = string
-  default    = "vpc-09dabb72414674da8"
+  default    = "vpc-0c14cb4ae5075b0ae"
 }
 
 # ID da Subnet existente (não cria nova Subnet)
 variable "subnet_id" {
   description = "ID da Subnet existente dentro da VPC"
   type        = string
-  default     = "subnet-0e00ce0cb488df91f"
+  default     = "subnet-0a771b3d282ae5d25"
 }
 
 variable "labRole" {
-  default = "arn:aws:iam::896497467373:role/LabRole"
+  default = "arn:aws:iam::237162995521:role/LabRole"
 }
 
 variable "aws_region" {
@@ -57,6 +57,5 @@ variable "aws_region" {
 variable "aws_profile" {
   description = "Perfil AWS CLI para contas pessoais (deixe vazio no AWS Academy)"
   type        = string
-  default     = ""
+  default     = "FIAP"
 }
-
